@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>ჩემი ჰობები:</h2>
+    <br>
+    {% for i in hobbies %}
+        {{ i }},
+    {% endfor %}
+
+
+{% if grade >= 12 %}
+    <p class="status">აბიტურიენტი 🎓</p>
+{% else %}
+    <p class="status">მომავალი აბიტურიენტი 💡</p>
+{% endif %}
+{% endblock %}

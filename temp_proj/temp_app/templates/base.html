@@ -1,0 +1,25 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}My Site{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <header>
+        <h1>Welcome to Dachi's Page 🎮</h1>
+        <a href="/">Home</a> ----
+        <a href="/info/">Info</a> ----
+        <a href="/hobbies/">Hobbies</a>
+    </header>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer>
+        <p>Created by Dachi Bebiasvili © 2025</p>
+    </footer>
+</body>
+</html>

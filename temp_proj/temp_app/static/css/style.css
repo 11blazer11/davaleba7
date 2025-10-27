@@ -1,0 +1,122 @@
+/* ძირითადი სტილი */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #e8f9fd, #f9f9f9);
+    color: #222;
+    display: flex;
+    min-height: 100vh;
+}
+
+/* მარცხენა ნავიგაცია (navbar) */
+header {
+    background: linear-gradient(180deg, #1b1f3b, #2a5298);
+    color: white;
+    width: 230px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 30px;
+    box-shadow: 3px 0 12px rgba(0, 0, 0, 0.3);
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+/* ნავიგაციის სათაური */
+header h1 {
+    font-size: 1.4rem;
+    text-align: center;
+    margin-bottom: 40px;
+    font-weight: 600;
+}
+
+/* ნავიგაციის ღილაკები */
+nav {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    width: 100%;
+    align-items: center;
+}
+
+nav a {
+    display: block;
+    background: linear-gradient(90deg, #00c6ff, #0072ff);
+    color: white;
+    text-decoration: none !important;
+    font-weight: bold;
+    padding: 12px 25px;
+    border-radius: 10px;
+    width: 75%;
+    text-align: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+nav a:hover {
+    background: linear-gradient(90deg, #ff7eb3, #ff758c);
+    transform: scale(1.07);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
+}
+
+/* კონტენტი მარჯვნივ, სიგანე უფრო ფართო */
+main {
+    flex: 1;
+    padding: 40px 60px;
+    background-color: white;
+    margin: 10px;
+    border-radius: 20px;     
+    min-width: 60%;       
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* სათაურები */
+h2 {
+    color: #1b1f3b;
+    font-size: 2em;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+/* ტექსტი */
+p, li {
+    font-size: 1.1em;
+    line-height: 1.5em;
+}
+
+/* ჰობების სია */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: #f1f5ff;
+    margin: 10px 0;
+    padding: 10px 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+    width: fit-content;
+}
+
+li:hover {
+    background: #d8e2ff;
+    transform: translateX(5px);
+}
+
+/* სტატუსის ტექსტი */
+.status {
+    font-size: 1.3em;
+    color: #009933;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* footer */
+footer {
+    margin-top: auto;
+    padding: 10px;
+    font-size: 0.85rem;
+    color: #cce0ff;
+}
